@@ -15,7 +15,7 @@ export default function Hero() {
           <br />
           is better
           <br />
-          with a <span className='text-primary-color'>Pizza</span>
+          with a <span className='text-primary-color italic'>Pizza</span>
         </h1>
         <p className='mt-4 text-muted-foreground text-sm'>
           Pizza is the missing piece that makes every day complete, a simple yer

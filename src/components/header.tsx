@@ -11,22 +11,22 @@ const links = [
   },
   {
     title: 'Menu',
-    href: PAGES.MENU,
+    href: '#menu',
   },
   {
     title: 'About',
-    href: PAGES.ABOUT,
+    href: '#about',
   },
   {
     title: 'Contact',
-    href: PAGES.CONTACT,
+    href: '#contact',
   },
 ];
 
 export default function Header() {
   return (
-    <div className='w-screen bg-background sticky top-0 z-50 shadow-md'>
-      <header className='w-full flex items-center justify-between py-2 max-w-4xl mx-auto px-4'>
+    <div className='w-screen bg-background sticky top-0 z-50 shadow-sm shadow-primary-foreground'>
+      <header className='flex items-center justify-between py-4 max-w-4xl mx-auto px-6'>
         <Link
           href={PAGES.HOME}
           className='text-primary-color font-bold text-2xl'

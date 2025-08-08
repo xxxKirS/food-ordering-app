@@ -14,7 +14,7 @@ export default function RootLayout({
   return (
     <>
       <Header />
-      <div className='flex flex-col mt-8 max-w-4xl mx-auto px-4'>
+      <div className='flex flex-col py-8 max-w-4xl mx-auto px-4'>
         {children}
       </div>
     </>
